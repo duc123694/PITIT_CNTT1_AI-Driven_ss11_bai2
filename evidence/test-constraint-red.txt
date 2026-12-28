@@ -1,0 +1,39 @@
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (211.5911ms)
+✖ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (13.8312ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (20.9068ms)
+✔ hai lịch liền kề đều được nhận (25.9692ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (11.035ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (24.027ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (24.7878ms)
+✔ hủy lịch không tồn tại trả 404 (1.6304ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 7
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 508.8823
+
+✖ failing tests:
+
+test at tests\booking-basics.test.js:16:1
+✖ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (13.8312ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  201 !== 400
+  
+      at TestContext.<anonymous> (file:///C:/Users/Admin%20BVCN88%2002/Documents/Downloads/homework-session-11-bank/ex05/app/tests/booking-basics.test.js:18:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1019:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 201,
+    expected: 400,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
